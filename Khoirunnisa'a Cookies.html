@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Khoirunnisa'a Cookies</title>
+
+<link rel="icon" href="481679100_960485536191575_8308727741946301536_n-removebg-preview.png">
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500&family=Playfair+Display:wght@600&family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<nav>
+<div class="logo">
+<img src="481679100_960485536191575_8308727741946301536_n-removebg-preview.png">
+<span>Khoirunnisa'a Cookies</span>
+</div>
+
+<div>
+<a href="#home">Home</a>
+<a href="#catalog">Catalog</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+
+<section id="home" class="hero">
+<h2>Ramadhan</h2>
+<h1>SPECIAL COOKIES</h1>
+</section>
+
+<section id="catalog">
+<h2 class="title">Menu Cookies:</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="IMG-20260217-WA0040.jpg">
+<div class="nama">Kue Kacang</div>
+<p class="desc">Kue kering dengan bahan dasar kacang yang gurih</p>
+<button onclick="pesan('Kue Kacang')">Pesan</button>
+</div>
+
+<div class="card">
+<img src="IMG-20260217-WA0038.jpg">
+<div class="nama">Nastar Keju</div>
+<p class="desc">Kue kering dengan isian selai nanas yang di padukan dengan gurihnya keju </p>
+<button onclick="pesan('Nastar keju')">Pesan</button>
+</div>
+
+<div class="card">
+<img src="IMG-20260217-WA0034.jpg">
+<div class="nama">Kastangel</div>
+<p class="desc">kue kering dengan rasa keju di dalam nya</p>
+<button onclick="pesan('Kastangel')">Pesan</button>
+</div>
+
+<div class="card">
+<img src="IMG-20260217-WA0037.jpg">
+<div class="nama">Nastar Gulung</div>
+<p class="desc">Kue kering dengan isian selai nanas yang lembut</p>
+<button onclick="pesan('Nastar Gulung')">Pesan</button>
+</div>
+
+<div class="card">
+<img src="IMG-20260217-WA0033.jpg">
+<div class="nama">Putri Salju</div>
+<p class="desc">Kue kering dengan taburan gula salju</p>
+<button onclick="pesan('Putri Salju')">Pesan</button>
+</div>
+
+<div class="card">
+<img src="IMG-20260217-WA0031.jpg">
+<div class="nama">Sagu Keju </div>
+<p class="desc">Kue kering dengan perpaduan sagu dan keju yang meleleh di mulut</p>
+<button onclick="pesan('Sagu Keju')">Pesan</button>
+</div>
+
+<div class="card">
+<img src="IMG-20260217-WA0029.jpg">
+<div class="nama">Choco Hazelnut</div>
+<p class="desc">Kue kering yang di padukan dengan coklat hazelnut di atasnya</p>
+<button onclick="pesan('Choco Hazelnut')">Pesan</button>
+</div>
+
+<div class="card">
+<img src="IMG-20260217-WA0035.jpg">
+<div class="nama">Choco Stick</div>
+<p class="desc">kue kering dengan paduan coklat di atasnya </p>
+<button onclick="pesan('Choco Stick')">Pesan</button>
+</div>
+
+<div class="card">
+<img src="IMG-20260217-WA0039.jpg">
+<div class="nama">kue Surni</div>
+<p class="desc">kue klasik dengan bentuk bunga yang cantik</p>
+<button onclick="pesan('Kue Surni')">Pesan</button>
+</div>
+
+<div class="card">
+<img src="IMG-20260217-WA0036.jpg">
+<div class="nama">Lidah Kucing</div>
+<p class="desc">kue kering yang gurih dan renyah</p>
+<button onclick="pesan('Lidah Kucing')">Pesan</button>
+</div>
+
+<div class="card">
+<img src="IMG-20260217-WA0032.jpg">
+<div class="nama">Red Velvet Stick</div>
+<p class="desc">Kue kering dengan rasa red velvet yang unik</p>
+<button onclick="pesan('Red Velvet Stick')">Pesan</button>
+</div>
+
+<div class="card">
+<img src="IMG-20260217-WA0030.jpg">
+<div class="nama">Marie Bear</div>
+<p class="desc">Kue kering bentuk dengan beruang yang lucu</p>
+<button onclick="pesan('Marie Bear')">Pesan</button>
+</div>
+
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<p>📱 085226652849</p>
+<p>📷 Instagram: khoirunnisaa_cookies</p>
+<p>📍 Jl. Wahid Hasyim No.55, Taman, Pemalang</p>
+</section>
+
+<footer>
+© 2026 Khoirunnisa'a Cookies / Techpahit.id 
+</footer>
+
+<script>
+function pesan(nama){
+let nomor="6285226652849";
+let text="Halo saya mau pesan "+nama;
+window.open(`https://wa.me/${nomor}?text=${encodeURIComponent(text)}`);
+}
+</script>
+
+</body>
+</html>
